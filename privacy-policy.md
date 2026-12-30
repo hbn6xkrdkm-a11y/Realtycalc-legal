@@ -1,7 +1,7 @@
 # Privacy Policy for RealtyCalc
 Last updated: 12/9/2025
 
-Thank you for using RealtyCalc (“the App”), owned and operated by **BROW INDUSTRIES LLC** (“I”, “ME”).  
+Thank you for using RealtyCalc (“the App”), owned and operated by **Brow Industries LLC** (“we”, “us”).  
 Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect information when you use the App.
 
 ---
@@ -83,5 +83,5 @@ We may update this policy from time to time. Updates will be posted on this page
 ## 9. Contact Us
 If you have questions about this Privacy Policy, please contact:
 
-BROW INDUSTRIES LLC
-https://onvergehq.com/contact
+Brow Industries LLC
+https://browindustries.dev/support/

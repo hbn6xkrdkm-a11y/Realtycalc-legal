@@ -1,7 +1,7 @@
 # Terms of Use for RealtyCalc
 Last updated: 12/9/2025
 
-Welcome to RealtyCalc (“the App”), owned and operated by **BROW INDUSTRIES LLC** (“I”, “Me").  
+Welcome to RealtyCalc (“the App”), owned and operated by **Brow Industries LLC** (“we”, “us”).  
 By downloading or using the App, you agree to these Terms of Use.
 
 Please read them carefully.
@@ -59,7 +59,7 @@ We do not process or store payment information.
 ---
 
 ## 6. Intellectual Property
-All content, design, code, and branding within RealtyCalc are the property of **BROW INDUSTRIES LLC**.
+All content, design, code, and branding within RealtyCalc are the property of **Brow Industries LLC**.
 
 You may not copy, distribute, or create derivative works without written permission.
 
@@ -103,5 +103,5 @@ Continued use of the App after updates means you accept the revised Terms.
 ## 11. Contact Us
 For questions about these Terms, contact:
 
-BROW INDUSTRIES LLC
-https://onvergehq.com/contact
+Brow Industries LLC
+https://browindustries.dev/support/
